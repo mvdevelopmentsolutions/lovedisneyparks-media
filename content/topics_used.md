@@ -9,3 +9,9 @@ All Disney parks worldwide and anything Disney-parks related (Walt Disney World,
 
 ## Used
 - 2026-12-16 | Walt's apartment above the Disneyland firehouse | the lamp left lit in the window (example, not posted)
+- 2026-12-18 | tree of life carvings | How many animals can you find?
+- 2026-12-19 | june 14 1959 matterhorn monorail | Two rides opened on one day
+- 2026-12-20 | spaceship earth 1982 | How far back does this ride go?
+- 2026-12-21 | contemporary resort monorail | Would you ride through a hotel?
+- 2026-12-22 | tokyo disneyland 1983 | Where was Disney's first park abroad?
+- 2026-12-23 | haunted mansion six year wait | Why did it take six years to open?
