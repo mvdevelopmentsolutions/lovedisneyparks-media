@@ -16,3 +16,10 @@ Account: @love.disneyparks on Facebook and Instagram.
 | Mon Dec 21 | [Would you ride through a hotel?](2026-12-21/1-contemporary-resort-monorail.mp4) |
 | Tue Dec 22 | [Where was Disney's first park abroad?](2026-12-22/1-tokyo-disneyland-1983.mp4) |
 | Wed Dec 23 | [Why did it take six years to open?](2026-12-23/1-haunted-mansion-six-year-wait.mp4) |
+| Thu Dec 24 | [Why was this boat built in two places?](2026-12-24/1-mark-twain-built-in-two-places.mp4) |
+| Fri Dec 25 | [Did this train once haul sugar cane?](2026-12-25/1-fred-gurley-1894-locomotive.mp4) |
+| Sat Dec 26 | [Where was China's first Disney park?](2026-12-26/1-hong-kong-disneyland-2005.mp4) |
+| Sun Dec 27 | [A Disney park built around water?](2026-12-27/1-tokyo-disneysea-seven-ports.mp4) |
+| Mon Dec 28 | [When did this drawbridge move?](2026-12-28/1-castle-drawbridge-1955-1983.mp4) |
+| Tue Dec 29 | [Why did this park open on Earth Day?](2026-12-29/1-animal-kingdom-earth-day-1998.mp4) |
+| Wed Dec 30 | [Did this park change its name?](2026-12-30/1-hollywood-studios-renamed-2008.mp4) |
