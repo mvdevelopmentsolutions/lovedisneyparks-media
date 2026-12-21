@@ -23,3 +23,10 @@ Account: @love.disneyparks on Facebook and Instagram.
 | Mon Dec 28 | [When did this drawbridge move?](2026-12-28/1-castle-drawbridge-1955-1983.mp4) |
 | Tue Dec 29 | [Why did this park open on Earth Day?](2026-12-29/1-animal-kingdom-earth-day-1998.mp4) |
 | Wed Dec 30 | [Did this park change its name?](2026-12-30/1-hollywood-studios-renamed-2008.mp4) |
+| Thu Dec 31 | [Did Walt see this ride open?](2026-12-31/1-pirates-caribbean-walt-1967.mp4) |
+| Fri Jan 1 | [Did this resort start with another name?](2027-01-01/1-euro-disney-1992-first-name.mp4) |
+| Sat Jan 2 | [Was this ride the first Space Mountain?](2027-01-02/1-space-mountain-disneyland-1977.mp4) |
+| Sun Jan 3 | [When did this runaway mine train open?](2027-01-03/1-big-thunder-mountain-1979.mp4) |
+| Mon Jan 4 | [Can this island only be reached by raft?](2027-01-04/1-tom-sawyer-island-1956.mp4) |
+| Tue Jan 5 | [Which resort opened in 1988 by the lake?](2027-01-05/1-grand-floridian-1988.mp4) |
+| Wed Jan 6 | [Which hotel opened with Magic Kingdom?](2027-01-06/1-polynesian-village-1971.mp4) |

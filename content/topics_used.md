@@ -22,3 +22,10 @@ All Disney parks worldwide and anything Disney-parks related (Walt Disney World,
 - 2026-12-28 | castle drawbridge 1955 1983 | When did this drawbridge move?
 - 2026-12-29 | animal kingdom earth day 1998 | Why did this park open on Earth Day?
 - 2026-12-30 | hollywood studios renamed 2008 | Did this park change its name?
+- 2026-12-31 | pirates caribbean walt 1967 | Did Walt see this ride open?
+- 2027-01-01 | euro disney 1992 first name | Did this resort start with another name?
+- 2027-01-02 | space mountain disneyland 1977 | Was this ride the first Space Mountain?
+- 2027-01-03 | big thunder mountain 1979 | When did this runaway mine train open?
+- 2027-01-04 | tom sawyer island 1956 | Can this island only be reached by raft?
+- 2027-01-05 | grand floridian 1988 | Which resort opened in 1988 by the lake?
+- 2027-01-06 | polynesian village 1971 | Which hotel opened with Magic Kingdom?
