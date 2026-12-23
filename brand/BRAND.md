@@ -37,6 +37,7 @@ All branding must be super high resolution, crisp and clear. Render at 2x to 3x 
 ## Disney rules (required)
 - This is a fan page. Every bio says: "Fan page. Not affiliated with The Walt Disney Company."
 - Never use Disney logos, the Disney script lettering, castle silhouettes, Mickey ears shapes, or any character (drawn, costumed, animatronic or as merchandise) in branding, covers or thumbnails.
-- Never use Disney music, audio, ride soundtracks or footage. Use original or properly licensed music only.
+- Never use Disney music, audio or ride soundtracks, and never Disney's own videos. Use original or properly licensed music only.
+- Real park footage is welcome from free open-license sources only (Wikimedia Commons, public domain archives, Pexels, Pixabay), with the clip's own audio removed. Characters may appear only in the background, never as the subject. Full rules: `la/FOOTAGE.md` in pureputt (branch claude/love-augusta).
 - Photos: only public domain or CC-licensed photos with the license recorded (Wikimedia Commons and similar). No Disney press photos, no screenshots from Disney videos or apps, no photos where a character is the subject.
 - News and tips must come from Disney's own announcements (for example the Disney Parks Blog) or reputable outlets, and must be dated. Prices, hours and policies change: say "as of <date>" and re-check before each batch.
